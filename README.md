@@ -1,3 +1,9 @@
+# XARION / sbomasm
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 # `sbomasm`: The Complete SBOM Management Toolkit
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/interlynk-io/sbomasm.svg)](https://pkg.go.dev/github.com/interlynk-io/sbomasm)
